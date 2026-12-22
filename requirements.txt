@@ -1,0 +1,11 @@
+numpy>=2.0
+scipy
+pandas
+matplotlib
+mne
+scikit-learn
+xgboost
+pingouin
+statsmodels
+openpyxl
+tqdm
